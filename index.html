@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetuko Alfaridzhy — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail
+  3" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">welcome to my portofolio</div>
+    <ul class="nav-links">
+      <li><a href="#about">Profil</a></li>
+      <li><a href="#experience">Pengalaman</a></li>
+      <li><a href="#skills">Kemampuan</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">Profil</a></li>
+      <li><a href="#experience" class="mobile-link">Pengalaman</a></li>
+      <li><a href="#skills" class="mobile-link">Kemampuan</a></li>
+      <li><a href="#contact" class="mobile-link">Kontak</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="grid-lines"></div>
+     <div class="particles" id= "particles"></div>
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+    <div class="glow-boxes">
+      <div class="gbox gbox-1"></div>
+      <div class="gbox gbox-2"></div>
+      <div class="gbox gbox-3"></div>
+      <div class="gbox gbox-4"></div>
+      <div class="gbox gbox-5"></div>
+      <div class="gbox gbox-6"></div>
+      <div class="gbox gbox-7"></div>
+      <div class="gbox gbox-8"></div>
+    </div>
+  </div>
+
+  <!-- Ganti hero-content menjadi hero-layout -->
+  <div class="hero-layout">
+    <div class="hero-content">
+      <div class="hero-tag animate-in" style="animation-delay:0.1s">
+        <span class="dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-name animate-in" style="animation-delay:0.3s">
+        <span class="name-first" data-text="Tetuko">Tetuko</span>
+        <span class="name-last italic">Alfaridzhy</span>
+      </h1>
+      <p class="hero-role animate-in" style="animation-delay:0.5s">
+        Staff COD &nbsp;·&nbsp; Admin &nbsp;·&nbsp; Entrepreneur
+      </p>
+      <p class="hero-location animate-in" style="animation-delay:0.6s">
+        📍 Pamulang, Kota Tangerang Selatan
+      </p>
+      <div class="hero-cta animate-in" style="animation-delay:0.8s">
+        <a href="#about" class="btn btn-primary">Lihat Portofolio</a>
+        <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <!-- Tambahkan foto di sini -->
+    <div class="hero-image animate-in" style="animation-delay:0.5s">
+      <div class="hero-image-wrapper">
+        <img src="FOTOHOME.png" alt="Tetuko Alfaridzhy" />
+        <div class="hero-image-glow"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">— Profil Singkat</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Siapa <span class="italic highlight">Saya?</span></h2>
+          <p>Saya lulusan SMK Negeri 10 Kota Bekasi jurusan Manajemen Perkantoran dan saat ini sedang menempuh pendidikan S1 Informatika di Universitas Pamulang. Saya memiliki pengalaman di bidang administrasi, HRD, telemarketing, pengurusan dokumen properti, serta wirausaha. Selama magang, saya terbiasa melakukan pengarsipan dokumen, penginputan data karyawan, membantu proses perekrutan, dan melakukan cross check data karyawan dalam skala nasional. Saya juga memiliki pengalaman menghubungi calon klien dan membangun komunikasi yang baik melalui kegiatan telemarketing.</p>
+          <p>Selain itu, saya pernah membantu proses administrasi dan pengurusan dokumen properti dengan berkoordinasi langsung ke kelurahan dan instansi terkait hingga dokumen selesai diterima pembeli. Pengalaman berwirausaha di bidang makanan, arang briket, batok kelapa, dan jual beli iPhone membuat saya memahami komunikasi pelanggan, negosiasi, pemasaran, dan pengelolaan usaha.</p>
+          <p>Saya memiliki kemampuan dalam administrasi perkantoran, Microsoft Office seperti Microsoft Word, Microsoft Excel, dan Microsoft PowerPoint, serta kemampuan komunikasi, public speaking, problem solving, dan kerja sama tim. Saya adalah pribadi yang disiplin, teliti, cepat belajar, dan mampu beradaptasi dengan lingkungan kerja baru.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Pengalaman<br/>Magang</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Organisasi<br/>Diikuti</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Transaksi<br/>COD</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-inner">
+            <div class="card-icon">
+              <img src="foto.jpeg" alt="Tetuko Alfaridzhy" />
+            </div>
+            <h3>Tetuko A. Setianusa</h3>
+            <p class="card-role">Staff COD</p>
+            <div class="card-info">
+              <div><span>📧</span> tetukoasn@gmail.com</div>
+              <div><span>📱</span> +62 896-6059-5678</div>
+              <div><span>🎓</span> Universitas Pamulang</div>
+              <div><span>💼</span> Teknik Informatika</div>
+            </div>
+            <a href="https://www.linkedin.com/in/tetuko-alfaridzhy-bb866035a" target="_blank" class="card-linkedin">LinkedIn →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-label">— Riwayat Pendidikan</div>
+      <h2 class="section-title">Pendidikan</h2>
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-year">2022 – 2025</div>
+          <div class="edu-content">
+            <h3>SMK Negeri 10 Kota Bekasi</h3>
+            <p>Jurusan Manajemen Perkantoran</p>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-year">2025 – Sekarang</div>
+          <div class="edu-content">
+            <h3>Universitas Pamulang</h3>
+            <p>Prodi Teknik Informatika</p>
+            <span class="badge badge-active">Aktif</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-label">— Pengalaman</div>
+      <h2 class="section-title">Perjalanan <span class="italic highlight">Karir</span></h2>
+
+      <div class="exp-tabs">
+        <button class="tab-btn active" data-tab="magang">Magang</button>
+        <button class="tab-btn" data-tab="organisasi">Organisasi</button>
+        <button class="tab-btn" data-tab="wirausaha">Wirausaha</button>
+      </div>
+
+      <!-- MAGANG -->
+      <div class="tab-content active" id="tab-magang">
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Staff HRD Intern</h3>
+              <p class="exp-company">PT Dakota Buana Semesta</p>
+            </div>
+            <span class="exp-type">Magang</span>
+          </div>
+          <ul class="exp-list">
+            <li>cross check data CV karyawan resign dari berbagai wilayah di Indonesia.</li>
+            <li>Mengelola dan mengarsipkan dokumen perusahaan secara rapi dan sistematis.</li>
+            <li>Menginput data karyawan perusahaan ke dalam sistem dan database.</li>
+            <li>Membantu proses perekrutan karyawan, mulai dari seleksi administrasi hingga penjadwalan interview.</li>
+            <li>Memastikan data dan dokumen karyawan tersusun dengan akurat dan mudah diakses.</li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+                <h3>Telemarketing</h3>
+                <p class="exp-company">PT International Business Futures</p>
+              </div>
+            <span class="exp-type">Magang</span>
+          </div>
+          <ul class="exp-list">
+            <li>Menghubungi calon klien melalui telepon setiap hari.</li>
+            <li>Menjelaskan produk dan layanan perusahaan kepada calon klien.</li>
+            <li>Mencari dan mengumpulkan data calon klien yang berpotensi.</li>
+            <li>Melakukan follow up kepada calon klien yang tertarik.</li>
+            <li>Menjadwalkan pertemuan atau panggilan lanjutan dengan tim sales.</li>
+            <li>Membantu meningkatkan jumlah prospek dan relasi perusahaan.</li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Staff Lapangan dan Administrasi Notaris</h3>
+              <p class="exp-company">Notaris Nova Helda</p>
+            </div>
+            <span class="exp-type"> Frelance</span>
+          </div>
+          <ul class="exp-list">
+             <li>Melakukan survei lapangan terhadap properti yang akan dijual.</li>
+             <li>Mengurus dokumen dan persyaratan administrasi penjualan properti.</li>
+             <li>Berkoordinasi dengan kelurahan, kantor pemerintahan, dan pihak terkait.</li>
+             <li>Memastikan seluruh proses dokumen selesai hingga diterima pembeli.</li>
+             <li>Membantu proses administrasi dan legalitas transaksi properti.</li>
+          </ul>
+      </div>
+      </div>
+      
+      <!-- ORGANISASI -->
+      <div class="tab-content" id="tab-organisasi">
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Ketua Seksi Bidang 1 (Keagamaan)</h3>
+              <p class="exp-company">OSIS SMK Negeri 10 Kota Bekasi</p>
+            </div>
+            <span class="exp-type org">Organisasi</span>
+          </div>
+          <ul class="exp-list">
+            <li>Mengkoordinasi kegiatan keagamaan sekolah dan mengatur jadwal acara</li>
+            <li>Memimpin pelaksanaan kegiatan keagamaan siswa</li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Wakil Ketua</h3>
+              <p class="exp-company">Paskibraka SMK Negeri 10 Kota Bekasi</p>
+            </div>
+            <span class="exp-type org">Organisasi</span>
+          </div>
+          <ul class="exp-list">
+            <li>Mengatur struktur organisasi dan memimpin latihan baris-berbaris</li>
+            <li>Mendampingi ketua dalam menyusun program kerja</li>
+          </ul>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Anggota Aktif</h3>
+              <p class="exp-company">Organisasi Keagamaan Sekolah</p>
+            </div>
+            <span class="exp-type org">Organisasi</span>
+          </div>
+          <ul class="exp-list">
+            <li>Berperan aktif dalam kegiatan keagamaan sekolah</li>
+            <li>Membangun kerjasama antar anggota dan mengembangkan nilai religius</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- WIRAUSAHA -->
+      <div class="tab-content" id="tab-wirausaha">
+        <div class="exp-card reveal featured">
+          <div class="exp-header">
+            <div>
+              <h3>Wirausaha Mandiri – Jual Beli iPhone</h3>
+              <p class="exp-company">Self-Employed / Entrepreneur</p>
+            </div>
+            <span class="exp-type biz">Bisnis</span>
+          </div>
+          <ul class="exp-list">
+            <li>Menjual iPhone bekas melalui marketplace, media sosial, dan penjualan langsung</li>
+            <li>Melakukan pengecekan menyeluruh: battery health, Face ID, kamera, speaker, jaringan, dan status iCloud</li>
+            <li>Menangani proses COD dengan aman, tepat waktu, dan sesuai kesepakatan</li>
+            <li>Melakukan negosiasi harga dengan calon pembeli hingga tercapai kesepakatan</li>
+            <li>Mengunggah foto dan deskripsi produk yang menarik untuk meningkatkan minat pembeli</li>
+            <li>Membangun kepercayaan pelanggan melalui pelayanan yang ramah dan responsif</li>
+          </ul>
+          <div class="biz-tags">
+            <span>COD</span><span>Marketplace</span><span>Negosiasi</span><span>iPhone</span><span>Customer Service</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">— Kemampuan</div>
+      <h2 class="section-title">Skills & <span class="italic highlight">Keahlian</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-icon"></span> Hard Skills</h4>
+          <div class="skill-pills">
+            <span>Microsoft Office</span>
+            <span>Word</span>
+            <span>Excel</span>
+            <span>PowerPoint</span>
+            <span>Administrasi & Manajemen Data</span>
+            <span>Customer Service</span>
+            <span>Digital Marketing Dasar</span>
+            <span>Bahasa Inggris (Dasar)</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h4><span class="skill-icon"></span> Soft Skills</h4>
+          <div class="skill-pills soft">
+            <span>Public Speaking</span>
+            <span>Problem Solving</span>
+            <span>Leadership</span>
+            <span>Teamwork</span>
+            <span>Komunikasi Efektif</span>
+            <span>Adaptasi</span>
+            <span>Manajemen Waktu</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal full-width">
+          <h4><span class="skill-icon"></span> Kemampuan Relevan – Staff COD</h4>
+          <div class="skill-pills relevant">
+            <span>Paham kondisi & spesifikasi iPhone</span>
+            <span>Pengalaman COD langsung</span>
+            <span>Komunikasi baik & sopan</span>
+            <span>Teliti dalam cek unit</span>
+            <span>Negosiasi harga</span>
+            <span>Kerja lapangan</span>
+            <span>WhatsApp & Google Maps</span>
+            <span>Marketplace</span>
+            <span>Jujur & Bertanggung Jawab</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--GALERY-->
+ <!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-label">— Dokumentasi</div>
+    <h2 class="section-title">Foto <span class="italic highlight">Kegiatan</span></h2>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal">
+        <img src="COD (1).jpeg" alt="Dokumentasi 1" />
+        <div class="gallery-overlay"><span>Transaksi iPhone XR 256</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (2).jpeg" alt="Dokumentasi 2" />
+        <div class="gallery-overlay"><span>Transaksi iPhone XR Beacukai</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (3).jpeg" alt="Dokumentasi 3" />
+        <div class="gallery-overlay"><span>Tuker tambah Unit</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (4).jpeg" alt="Dokumentasi 4" />
+        <div class="gallery-overlay"><span>Transaksi iPhone 11 Pro</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (5).jpeg" alt="Dokumentasi 5" />
+        <div class="gallery-overlay"><span>Deal Transaksi</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (6).jpeg" alt="Dokumentasi 6" />
+        <div class="gallery-overlay"><span>Pengambilan & Pengecekan Unit</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (7).jpeg" alt="Dokumentasi 7" />
+        <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div>
+      </div>
+      <div class="gallery-item reveal">
+        <img src="COD (8).jpeg" alt="Dokumentasi 8" />
+        <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div>
+      </div>
+        <div class="gallery-item reveal">
+          <img src="COD (9).jpeg" alt="Dokumentasi 9" />
+          <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div>
+        </div>
+          <div class="gallery-item reveal">
+            <img src="COD (10).jpeg" alt="Dokumentasi 10" />
+            <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="COD (11).jpeg" alt="Dokumentasi 11" />
+            <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div>
+          </div>
+           <div class="gallery-item reveal">
+            <img src="COD (12).jpeg" alt="Dokumentasi 12" />
+            <div class="gallery-overlay"><span>Transaksi iPhone 12 Pro Max</span></div> 
+      </div>
+    </div>
+  </div>
+</section>
+  
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">— Kontak</div>
+      <h2 class="section-title">Mari <span class="italic highlight">Terhubung</span></h2>
+      <p class="contact-sub">Tertarik untuk bekerja sama? Hubungi saya melalui salah satu kanal berikut.</p>
+      <div class="contact-cards">
+        <a href="https://wa.me/6289660595678" class="contact-card reveal">
+          <div class="card-icon">
+            <img src="whtspp-removebg-preview.png">
+          </div>
+          <div class="cc-label">WhatsApp</div>
+          <div class="cc-value">+62896-6059-5678</div>
+        </a>
+        <a href="mailto:tetukoasn@gmail.com" class="contact-card reveal">
+          <div class="card-icon">
+            <img src="email-removebg-preview.png" alt="Email">
+          </div>
+          <div class="cc-label">Email</div>
+          <div class="cc-value">tetukoasn@gmail.com</div>
+        </a>
+        <a href="https://www.linkedin.com/in/tetuko-alfaridzhy-bb866035a" target="_blank" class="contact-card reveal">
+          <div class="card-icon">
+            <img src="linkin-removebg-preview.png" alt="LinkedIn">
+          </div>
+          <div class="cc-label">LinkedIn</div>
+          <div class="cc-value">tetuko-alfaridzhy</div>
+        </a>
+        <a href="https://www.instagram.com/co.alfaridzhy/" target="_blank" class="contact-card reveal">
+          <div class="card-icon">
+            <img src="instagram Logo.jpg" alt="Instagram">
+          </div>
+          <div class="cc-label">Instagram</div>
+          <div class="cc-value">@co.alfaridzhy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Tetuko Alfaridzhy Setianusa. Dibuat dengan ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
